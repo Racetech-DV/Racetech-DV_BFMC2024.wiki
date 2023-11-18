@@ -1,4 +1,4 @@
-## "Main" function is `understanding_lanes()`. 
+# "Main" function is `understanding_lanes()`. 
 Input is camera image 
 
 ![760](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/ca709461-f573-4bcd-9b09-43069d9411ad)
@@ -41,9 +41,13 @@ lines = lines[:,0].tolist()
 order_lines(lines)
 ```
 * **Function `cv2.HoughLinesP(img, 1, np.pi / 180, threshold=4, minLineLength=10, maxLineGap=5)` detects pixel sequences on the binary image that form an approximate line.**
-> * First parameter is image
-> * Second and third parameters are resolution that it looks for lines with (i.e. number of "potential lines")
-> * Fourth parameter determines how many pixels of "potential line" should lie exactly on a line so that potential line is considered a line
-> * Fifth parameter is minimal "potential line" length
-> * Sixth parameter is maximal gap between two neighbouring pixels in "potential line"
 * **Following code is solely technical**
+### Find left lane
+```
+left_lane = find_left_lane(lines, LEFT_REGION, img)
+right_lane = find_left_lane(lines, RIGHT_REGION, img)
+if len(left_lane)==0:
+    left_lane = None
+if len(right_lane)==0:
+   right_lane = None
+```
