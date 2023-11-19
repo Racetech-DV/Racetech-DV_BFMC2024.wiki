@@ -34,5 +34,21 @@
 
 ![sequence](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/c2242091-3c3b-4d34-ad55-04188a1b3920)
 
+* **Output. Here left marking is blue, right marking is green:**
+
+![output](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/8bab4d35-fc8a-40ab-82ae-dad76eddf209)
+
+
 ## Another example
+
+* **Input**
+![900](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/e3a9d1a3-570b-4333-968a-3a67db8720cc)
+* **Processed**
+![processed](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/732f246b-62f5-4067-8a41-d78210afb413)
+* **Lines**
+![lines](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/ee6e4160-3d74-4d69-9045-e889cdb85148)
+* **Sequence**
+![sequence](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/fc2197c2-5c48-418d-b28d-d261d49ae39c)
+* **Output** 
+![output](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/6753b5c3-354f-493c-b53f-d33195242baa)
 
