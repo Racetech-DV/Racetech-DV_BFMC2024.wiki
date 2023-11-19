@@ -32,7 +32,7 @@
 
 * **Here is shown sequences of lines regarding the example (from  dark to bright):**
 
-![sequence](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/c2242091-3c3b-4d34-ad55-04188a1b3920)
+![sequence](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/14c34676-4d13-4e46-b777-0c0c44e798f4)
 
 * **Output. Here left marking is blue, right marking is green:**
 
@@ -48,7 +48,7 @@
 * **Lines**
 ![lines](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/ee6e4160-3d74-4d69-9045-e889cdb85148)
 * **Sequence**
-![sequence](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/fc2197c2-5c48-418d-b28d-d261d49ae39c)
+![sequence](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/7e588b13-4e69-4be1-ab37-86e2a3b08dd5)
 * **Output** 
 ![output](https://github.com/Racetech-DV/Racetech-DV_BFMC2024/assets/118998605/6753b5c3-354f-493c-b53f-d33195242baa)
 
