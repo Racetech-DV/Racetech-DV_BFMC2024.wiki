@@ -1,3 +1,10 @@
+## Run this example 
+1. Clone [https://github.com/Racetech-DV/Datasets](https://github.com/Racetech-DV/Datasets)
+1. Go to Camera/OurTestMaterial/For Wiki
+1. Run `lane_detectionv3.py`
+1. To view another example, navigate to the bottom of `lane_detectionv3.py` and change this string `imgpath = os.path.abspath(os.path.join(os.getcwd(), '..', 'Test_13_02_23_Frames/0.jpg'))`
+1. All generated images are saved in the For Wiki/ Folder
+
 ## Idea
 * **Input is something like this. What we want now from this image is marking of the lane that the car is currently in and no more.**
 
