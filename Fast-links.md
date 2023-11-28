@@ -14,3 +14,5 @@ BFMC ROS code und anleitung: https://github.com/ECC-BFMC/Brain_ROS
 https://github.com/mcasanova1445/bfmc2023/tree/main
 
 https://github.com/efthimia145/BFMC-2021-Reports/tree/main
+
+https://github.com/cristisocaci/BFMC2020
