@@ -8,3 +8,7 @@ Installation: http://wiki.ros.org/noetic/Installation
 Tutorials: http://wiki.ros.org/ROS/Tutorials
 
 BFMC ROS code und anleitung: https://github.com/ECC-BFMC/Brain_ROS
+
+### Github repos other teams:
+
+https://github.com/mcasanova1445/bfmc2023/tree/main
