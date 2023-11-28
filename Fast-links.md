@@ -17,3 +17,7 @@ BFMC ROS code und anleitung: https://github.com/ECC-BFMC/Brain_ROS
 [https://github.com/cristisocaci/BFMC2020](https://github.com/cristisocaci/BFMC2020)
 * Repo of DRIVE_UM (at least visual perception is here)
 [https://github.com/KeithAzzopardi1998/DRIVE_UM_BFMC](https://github.com/KeithAzzopardi1998/DRIVE_UM_BFMC)
+
+### Contact with best of other teams:
+https://www.facebook.com/watch/?v=534265088154967 
+https://vroom.web.auth.gr/
