@@ -1,6 +1,7 @@
 ### What's provided 
 https://bosch-future-mobility-challenge-competition-regulation.readthedocs-hosted.com/data/whatsprovided.html
 
+https://mega.nz/folder/7TAjVISZ#DwlfgB_xHLqvuiU6QjI3AA
 ### ROS links to start (from Julian):
 
 Installation: http://wiki.ros.org/noetic/Installation
