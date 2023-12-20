@@ -1,7 +1,20 @@
 ### What's provided 
 https://bosch-future-mobility-challenge-competition-regulation.readthedocs-hosted.com/data/whatsprovided.html
 
-https://mega.nz/folder/7TAjVISZ#DwlfgB_xHLqvuiU6QjI3AA
+#### Videos from track
+- [Original (slow download)](https://mega.nz/folder/7TAjVISZ#DwlfgB_xHLqvuiU6QjI3AA)
+- [Mirror (fast download)](https://data.openhdfpv.org/bfmc/videos/videos.zip)
+
+
+| Videofiles | |
+| --- | --- |
+| [21-09-17-12-49-42.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-12-49-42.mp4) |[21-09-17-13-00-00.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-13-00-00.mp4) |
+| [21-09-17-12-39-53.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-12-39-53.mp4) |[bfmc2020_online_3.avi](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_3.avi) |
+| [21-09-17-12-42-08.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-12-42-08.mp4) |[21-09-17-12-47-28.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-12-47-28.mp4) |
+| [national_road-checkpiont.h264](https://data.openhdfpv.org/bfmc/videos/national_road-checkpiont.h264) |[bfmc2020_online_1.avi](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_1.avi) |
+| [bfmc2020_online_2.avi](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_2.avi) |[city_road-checkpiont.h264](https://data.openhdfpv.org/bfmc/videos/city_road-checkpiont.h264) |    
+| [highway.h264](https://data.openhdfpv.org/bfmc/videos/highway.h264) |[highway_road-checkpoint.h264](https://data.openhdfpv.org/bfmc/videos/highway_road-checkpoint.h264) |
+
 ### ROS links to start (from Julian):
 
 Installation: http://wiki.ros.org/noetic/Installation
