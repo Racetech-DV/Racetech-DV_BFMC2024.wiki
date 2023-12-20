@@ -9,11 +9,12 @@ https://bosch-future-mobility-challenge-competition-regulation.readthedocs-hoste
 | Videofiles | |
 | --- | --- |
 | [21-09-17-12-49-42.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-12-49-42.mp4) |[21-09-17-13-00-00.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-13-00-00.mp4) |
-| [21-09-17-12-39-53.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-12-39-53.mp4) |[bfmc2020_online_3.avi](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_3.avi) |
+| [21-09-17-12-39-53.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-12-39-53.mp4) |[bfmc2020_online_3 (.avi)](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_3.avi) [(.mp4)](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_3.mp4) |
 | [21-09-17-12-42-08.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-12-42-08.mp4) |[21-09-17-12-47-28.mp4](https://data.openhdfpv.org/bfmc/videos/21-09-17-12-47-28.mp4) |
-| [national_road-checkpiont.h264](https://data.openhdfpv.org/bfmc/videos/national_road-checkpiont.h264) |[bfmc2020_online_1.avi](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_1.avi) |
-| [bfmc2020_online_2.avi](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_2.avi) |[city_road-checkpiont.h264](https://data.openhdfpv.org/bfmc/videos/city_road-checkpiont.h264) |    
-| [highway.h264](https://data.openhdfpv.org/bfmc/videos/highway.h264) |[highway_road-checkpoint.h264](https://data.openhdfpv.org/bfmc/videos/highway_road-checkpoint.h264) |
+| [national_road-checkpoint (.h264)](https://data.openhdfpv.org/bfmc/videos/national_road-checkpiont.h264) [(.mp4)](https://data.openhdfpv.org/bfmc/videos/national_road-checkpiont.mp4) |[bfmc2020_online_1 (.avi)](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_1.avi) [(.mp4)](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_1.mp4) |
+| [bfmc2020_online_2 (.avi)](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_2.avi) [(.mp4)](https://data.openhdfpv.org/bfmc/videos/bfmc2020_online_2.mp4) |[city_road-checkpoint (.h264)](https://data.openhdfpv.org/bfmc/videos/city_road-checkpiont.h264) [(.mp4)](https://data.openhdfpv.org/bfmc/videos/city_road-checkpiont.mp4) |    
+| [highway (.h264)](https://data.openhdfpv.org/bfmc/videos/highway.h264) [(.mp4)](https://data.openhdfpv.org/bfmc/videos/highway.mp4) |[highway_road-checkpoint (.h264)](https://data.openhdfpv.org/bfmc/videos/highway_road-checkpoint.h264) [(.mp4)](https://data.openhdfpv.org/bfmc/videos/highway_road-checkpoint.mp4) |
+
 
 ### ROS links to start (from Julian):
 
